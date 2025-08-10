@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratham Kapoor Chouhan - Creative Technologist & Digital Artist</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>Pratham Chouhan</h2>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="https://wa.me/918250791848" target="_blank" class="btn btn--primary btn--sm">WhatsApp Me</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-3d-container">
+            <canvas id="hero3d"></canvas>
+        </div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span>✨ Available for New Projects</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">Creative Technologist</span>
+                    <br>& Digital Artist
+                </h1>
+                <p class="hero-subtitle">Transforming Ideas into Digital Realities</p>
+                <p class="hero-description">Specializing in cutting-edge 3D experiences, interactive web development, and AI-powered creative solutions that captivate audiences and drive results.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="50">0</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="25">0</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="3">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+
+                <div class="hero-skills">
+                    <span class="skill-pill">Three.js</span>
+                    <span class="skill-pill">Cinema4D</span>
+                    <span class="skill-pill">React</span>
+                    <span class="skill-pill">GSAP</span>
+                    <span class="skill-pill">AI Tools</span>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#portfolio" class="btn btn--primary btn--lg">
+                        <span>View My Work</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                    <a href="https://wa.me/918250791848" target="_blank" class="btn btn--outline btn--lg">
+                        <span>Start a Project</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-container">
+                    <div class="profile-frame">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/ecbd8e54-66b3-4ad7-b57c-26c22a4b7ec1.png" alt="Pratham Kapoor Chouhan" class="profile-img">
+                        <div class="profile-glow"></div>
+                    </div>
+                    <div class="floating-elements">
+                        <div class="floating-element" data-speed="2">🎨</div>
+                        <div class="floating-element" data-speed="3">⚡</div>
+                        <div class="floating-element" data-speed="1.5">💻</div>
+                        <div class="floating-element" data-speed="2.5">🚀</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>Passionate about creating digital experiences that push boundaries</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Hello, I'm Pratham Kapoor Chouhan</h3>
+                    <p>I'm a passionate creative technologist who bridges the gap between design and development. With expertise in cutting-edge tools and AI-powered workflows, I create immersive digital experiences that captivate and convert.</p>
+                    <p>My journey spans over 3 years of transforming complex ideas into stunning visual realities. From interactive 3D websites to AI-enhanced creative campaigns, I specialize in technologies that define the future of digital experiences.</p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🏆</div>
+                            <div class="highlight-content">
+                                <h4>50+ Successful Projects</h4>
+                                <p>Delivered across various industries</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">⭐</div>
+                            <div class="highlight-content">
+                                <h4>4.9/5 Average Rating</h4>
+                                <p>From satisfied clients worldwide</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">⚡</div>
+                            <div class="highlight-content">
+                                <h4>48hr Response Time</h4>
+                                <p>Quick turnaround guaranteed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="workspace-container">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/88d043cf-d74d-49cc-9806-ee3bf2ee9dee.png" alt="Creative Workspace" class="workspace-img">
+                        <div class="workspace-overlay">
+                            <div class="overlay-content">
+                                <h4>My Creative Space</h4>
+                                <p>Where ideas come to life</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Services</h2>
+                <p>Comprehensive creative solutions for modern digital challenges</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-service="ui-ux">
+                    <div class="service-header">
+                        <div class="service-icon">🎨</div>
+                        <div class="service-price">₹8,000</div>
+                    </div>
+                    <h3>UI/UX Design & Prototyping</h3>
+                    <p>Modern interface design with interactive prototypes using Figma, Adobe XD, and advanced design systems.</p>
+                    <div class="service-timeline">📅 1-2 weeks</div>
+                    <div class="service-tools">
+                        <span class="tool-tag">Figma</span>
+                        <span class="tool-tag">Adobe XD</span>
+                        <span class="tool-tag">Principle</span>
+                        <span class="tool-tag">ProtoPie</span>
+                    </div>
+                    <div class="service-deliverables">
+                        <h4>What You Get:</h4>
+                        <ul>
+                            <li>✅ Design Systems</li>
+                            <li>✅ Interactive Prototypes</li>
+                            <li>✅ User Flows</li>
+                            <li>✅ Design Specifications</li>
+                        </ul>
+                    </div>
+                    <div class="service-cta">
+                        <a href="https://wa.me/918250791848" target="_blank" class="btn btn--primary btn--full-width">Get Started</a>
+                    </div>
+                </div>
+
+                <div class="service-card featured" data-service="3d-design">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="service-header">
+                        <div class="service-icon">🎭</div>
+                        <div class="service-price">₹12,000</div>
+                    </div>
+                    <h3>3D Design & Animation</h3>
+                    <p>Professional 3D modeling, animation, and rendering for web, mobile, and marketing materials.</p>
+                    <div class="service-timeline">📅 2-3 weeks</div>
+                    <div class="service-tools">
+                        <span class="tool-tag">Cinema4D</span>
+                        <span class="tool-tag">Blender</span>
+                        <span class="tool-tag">After Effects</span>
+                        <span class="tool-tag">Spline</span>
+                    </div>
+                    <div class="service-deliverables">
+                        <h4>What You Get:</h4>
+                        <ul>
+                            <li>✅ 3D Models</li>
+                            <li>✅ Animations</li>
+                            <li>✅ Product Renders</li>
+                            <li>✅ Motion Graphics</li>
+                        </ul>
+                    </div>
+                    <div class="service-cta">
+                        <a href="https://wa.me/918250791848" target="_blank" class="btn btn--primary btn--full-width">Get Started</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-service="web-dev">
+                    <div class="service-header">
+                        <div class="service-icon">⚡</div>
+                        <div class="service-price">₹15,000</div>
+                    </div>
+                    <h3>Interactive Web Development</h3>
+                    <p>Cutting-edge web experiences with Three.js, WebGL, and advanced animation frameworks.</p>
+                    <div class="service-timeline">📅 3-4 weeks</div>
+                    <div class="service-tools">
+                        <span class="tool-tag">Three.js</span>
+                        <span class="tool-tag">React</span>
+                        <span class="tool-tag">Next.js</span>
+                        <span class="tool-tag">GSAP</span>
+                    </div>
+                    <div class="service-deliverables">
+                        <h4>What You Get:</h4>
+                        <ul>
+                            <li>✅ Interactive Websites</li>
+                            <li>✅ 3D Web Applications</li>
+                            <li>✅ Animation Systems</li>
+                            <li>✅ Performance Optimization</li>
+                        </ul>
+                    </div>
+                    <div class="service-cta">
+                        <a href="https://wa.me/918250791848" target="_blank" class="btn btn--primary btn--full-width">Get Started</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-service="ai-creative">
+                    <div class="service-header">
+                        <div class="service-icon">🤖</div>
+                        <div class="service-price">₹6,000</div>
+                    </div>
+                    <h3>AI-Enhanced Creative Solutions</h3>
+                    <p>Innovative projects combining AI tools with traditional design for unique creative outcomes.</p>
+                    <div class="service-timeline">📅 1 week</div>
+                    <div class="service-tools">
+                        <span class="tool-tag">Midjourney</span>
+                        <span class="tool-tag">ChatGPT</span>
+                        <span class="tool-tag">Runway ML</span>
+                        <span class="tool-tag">Adobe Firefly</span>
+                    </div>
+                    <div class="service-deliverables">
+                        <h4>What You Get:</h4>
+                        <ul>
+                            <li>✅ AI-Generated Assets</li>
+                            <li>✅ Automated Workflows</li>
+                            <li>✅ Creative Concepts</li>
+                            <li>✅ Content Generation</li>
+                        </ul>
+                    </div>
+                    <div class="service-cta">
+                        <a href="https://wa.me/918250791848" target="_blank" class="btn btn--primary btn--full-width">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio section-padding" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <p>A showcase of my latest work across different creative disciplines</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web-dev">
+                    <div class="portfolio-image">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/13d09e59-2203-4644-b534-fceb63fee30f.png" alt="Interactive Brand Experience">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Interactive Brand Experience</h3>
+                                <p>TechVision Inc</p>
+                                <div class="portfolio-tech">
+                                    <span>Three.js</span>
+                                    <span>GSAP</span>
+                                    <span>React</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-details">
+                        <h4>Interactive Brand Experience</h4>
+                        <p>Immersive 3D website with custom animations and particle effects for a tech startup.</p>
+                        <div class="portfolio-meta">
+                            <span class="meta-item">📅 4 weeks</span>
+                            <span class="meta-item">👥 TechVision Inc</span>
+                            <span class="meta-item">🏷️ Web Development</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="3d-design">
+                    <div class="portfolio-image">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/13d09e59-2203-4644-b534-fceb63fee30f.png" alt="E-commerce Product Visualization">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Product Visualization</h3>
+                                <p>StyleCraft</p>
+                                <div class="portfolio-tech">
+                                    <span>Cinema4D</span>
+                                    <span>Blender</span>
+                                    <span>WebGL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-details">
+                        <h4>E-commerce Product Visualization</h4>
+                        <p>Photorealistic 3D product renders and interactive 360° viewers for online store.</p>
+                        <div class="portfolio-meta">
+                            <span class="meta-item">📅 3 weeks</span>
+                            <span class="meta-item">👥 StyleCraft</span>
+                            <span class="meta-item">🏷️ 3D Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="ui-ux">
+                    <div class="portfolio-image">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/13d09e59-2203-4644-b534-fceb63fee30f.png" alt="SaaS Dashboard Design System">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Dashboard Design System</h3>
+                                <p>DataFlow Pro</p>
+                                <div class="portfolio-tech">
+                                    <span>Figma</span>
+                                    <span>Adobe XD</span>
+                                    <span>Principle</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-details">
+                        <h4>SaaS Dashboard Design System</h4>
+                        <p>Complete UI/UX design system with components, patterns, and interactive prototypes.</p>
+                        <div class="portfolio-meta">
+                            <span class="meta-item">📅 2 weeks</span>
+                            <span class="meta-item">👥 DataFlow Pro</span>
+                            <span class="meta-item">🏷️ UI/UX Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="ai-creative">
+                    <div class="portfolio-image">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/13d09e59-2203-4644-b534-fceb63fee30f.png" alt="AI-Powered Marketing Campaign">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>AI Marketing Campaign</h3>
+                                <p>GrowthHack Agency</p>
+                                <div class="portfolio-tech">
+                                    <span>Midjourney</span>
+                                    <span>ChatGPT</span>
+                                    <span>After Effects</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-details">
+                        <h4>AI-Powered Marketing Campaign</h4>
+                        <p>Complete visual campaign using AI tools for content generation and automation.</p>
+                        <div class="portfolio-meta">
+                            <span class="meta-item">📅 1 week</span>
+                            <span class="meta-item">👥 GrowthHack Agency</span>
+                            <span class="meta-item">🏷️ AI & Marketing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="mobile-design">
+                    <div class="portfolio-image">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/13d09e59-2203-4644-b534-fceb63fee30f.png" alt="Mobile App Interface Design">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Mobile App Design</h3>
+                                <p>FitnessPal App</p>
+                                <div class="portfolio-tech">
+                                    <span>Figma</span>
+                                    <span>Principle</span>
+                                    <span>Lottie</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-details">
+                        <h4>Mobile App Interface Design</h4>
+                        <p>Modern iOS and Android app design with micro-interactions and prototype testing.</p>
+                        <div class="portfolio-meta">
+                            <span class="meta-item">📅 2 weeks</span>
+                            <span class="meta-item">👥 FitnessPal App</span>
+                            <span class="meta-item">🏷️ Mobile Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="game-dev">
+                    <div class="portfolio-image">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/13d09e59-2203-4644-b534-fceb63fee30f.png" alt="WebGL Gaming Experience">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>WebGL Game</h3>
+                                <p>PlayZone Games</p>
+                                <div class="portfolio-tech">
+                                    <span>Three.js</span>
+                                    <span>WebGL</span>
+                                    <span>Socket.io</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-details">
+                        <h4>WebGL Gaming Experience</h4>
+                        <p>Browser-based 3D game with physics, animations, and real-time multiplayer features.</p>
+                        <div class="portfolio-meta">
+                            <span class="meta-item">📅 5 weeks</span>
+                            <span class="meta-item">👥 PlayZone Games</span>
+                            <span class="meta-item">🏷️ Game Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section-padding" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2>Technical Expertise</h2>
+                <p>Mastery across multiple creative and technical disciplines</p>
+            </div>
+            <div class="skills-content">
+                <div class="skills-3d-container">
+                    <canvas id="skills3d"></canvas>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-category" data-category="design">
+                        <h3>Design</h3>
+                        <div class="skill-item" data-skill="figma" data-level="95">
+                            <div class="skill-info">
+                                <span class="skill-name">Figma</span>
+                                <span class="skill-level">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="adobe-xd" data-level="91">
+                            <div class="skill-info">
+                                <span class="skill-name">Adobe XD</span>
+                                <span class="skill-level">91%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="91"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category" data-category="development">
+                        <h3>Development</h3>
+                        <div class="skill-item" data-skill="threejs" data-level="90">
+                            <div class="skill-info">
+                                <span class="skill-name">Three.js</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="react" data-level="88">
+                            <div class="skill-info">
+                                <span class="skill-name">React</span>
+                                <span class="skill-level">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="nextjs" data-level="89">
+                            <div class="skill-info">
+                                <span class="skill-name">Next.js</span>
+                                <span class="skill-level">89%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="89"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="webgl" data-level="86">
+                            <div class="skill-info">
+                                <span class="skill-name">WebGL</span>
+                                <span class="skill-level">86%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="86"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category" data-category="3d">
+                        <h3>3D & Animation</h3>
+                        <div class="skill-item" data-skill="cinema4d" data-level="85">
+                            <div class="skill-info">
+                                <span class="skill-name">Cinema4D</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="blender" data-level="82">
+                            <div class="skill-info">
+                                <span class="skill-name">Blender</span>
+                                <span class="skill-level">82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="82"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="gsap" data-level="92">
+                            <div class="skill-info">
+                                <span class="skill-name">GSAP</span>
+                                <span class="skill-level">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="92"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="after-effects" data-level="87">
+                            <div class="skill-info">
+                                <span class="skill-name">After Effects</span>
+                                <span class="skill-level">87%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="87"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="spline" data-level="88">
+                            <div class="skill-info">
+                                <span class="skill-name">Spline</span>
+                                <span class="skill-level">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="88"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category" data-category="ai">
+                        <h3>AI & Automation</h3>
+                        <div class="skill-item" data-skill="midjourney" data-level="94">
+                            <div class="skill-info">
+                                <span class="skill-name">Midjourney</span>
+                                <span class="skill-level">94%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="94"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Client Testimonials</h2>
+                <p>What my clients say about working with me</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <div class="avatar-placeholder">SJ</div>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>CEO, TechVision Inc</p>
+                            <div class="testimonial-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"Pratham delivered an absolutely stunning 3D website that exceeded all our expectations. The interactive elements and smooth animations perfectly captured our brand vision."</p>
+                    </div>
+                    <div class="testimonial-project">
+                        <span>Project: Interactive Brand Experience</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card featured">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <div class="avatar-placeholder">MC</div>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Michael Chen</h4>
+                            <p>Creative Director, StyleCraft</p>
+                            <div class="testimonial-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"The product visualizations were incredibly realistic and helped increase our online sales by 40%. Pratham's attention to detail is remarkable."</p>
+                    </div>
+                    <div class="testimonial-project">
+                        <span>Project: Product Visualization</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <div class="avatar-placeholder">ER</div>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Emily Rodriguez</h4>
+                            <p>Founder, DataFlow Pro</p>
+                            <div class="testimonial-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"Working with Pratham was a game-changer. The design system he created streamlined our entire development process and improved user satisfaction significantly."</p>
+                    </div>
+                    <div class="testimonial-project">
+                        <span>Project: SaaS Dashboard Design</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <div class="avatar-placeholder">DK</div>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>David Kumar</h4>
+                            <p>Marketing Head, GrowthHack Agency</p>
+                            <div class="testimonial-rating">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-content">
+                        <p>"The AI-powered campaign assets were creative, on-brand, and delivered in record time. Pratham truly understands how to leverage modern tools effectively."</p>
+                    </div>
+                    <div class="testimonial-project">
+                        <span>Project: AI Marketing Campaign</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Let's Create Something Amazing</h2>
+                <p>Ready to transform your ideas into digital reality? Let's discuss your project!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>Get In Touch</h3>
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <div class="contact-icon">📧</div>
+                                <div class="contact-details">
+                                    <h4>Email</h4>
+                                    <p>pratham9563@gmail.com</p>
+                                    <a href="mailto:pratham9563@gmail.com" class="contact-link">Send Email</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">📱</div>
+                                <div class="contact-details">
+                                    <h4>WhatsApp</h4>
+                                    <p>+91 8250791848</p>
+                                    <a href="https://wa.me/918250791848" target="_blank" class="contact-link">Chat Now</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">📍</div>
+                                <div class="contact-details">
+                                    <h4>Location</h4>
+                                    <p>India</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">⏰</div>
+                                <div class="contact-details">
+                                    <h4>Availability</h4>
+                                    <p>Available for New Projects</p>
+                                    <span class="status-badge available">Ready to Start</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <div class="contact-form-header">
+                        <h3>Start Your Project</h3>
+                        <p>Tell me about your vision and let's make it happen</p>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name *</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="service" class="form-label">Service Needed *</label>
+                                <select id="service" name="service" class="form-control" required>
+                                    <option value="">Select a service</option>
+                                    <option value="ui-ux">UI/UX Design & Prototyping</option>
+                                    <option value="3d-design">3D Design & Animation</option>
+                                    <option value="web-dev">Interactive Web Development</option>
+                                    <option value="ai-creative">AI-Enhanced Creative Solutions</option>
+                                    <option value="consultation">Project Consultation</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="budget" class="form-label">Project Budget *</label>
+                                <select id="budget" name="budget" class="form-control" required>
+                                    <option value="">Select budget range</option>
+                                    <option value="5000-10000">₹5,000 - ₹10,000</option>
+                                    <option value="10000-20000">₹10,000 - ₹20,000</option>
+                                    <option value="20000-50000">₹20,000 - ₹50,000</option>
+                                    <option value="50000+">₹50,000+</option>
+                                    <option value="discuss">Let's Discuss</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Project Description *</label>
+                            <textarea id="message" name="message" rows="5" class="form-control" placeholder="Tell me about your project, goals, and any specific requirements..." required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn--primary btn--full-width btn--lg">
+                                <span>Send Message</span>
+                                <div class="btn-glow"></div>
+                            </button>
+                            <div class="form-divider">or</div>
+                            <a href="https://wa.me/918250791848?text=Hi%20Pratham%2C%20I'm%20interested%20in%20discussing%20a%20project%20with%20you." target="_blank" class="btn btn--outline btn--full-width btn--lg">
+                                <span>Quick WhatsApp</span>
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Pratham Kapoor Chouhan</h3>
+                    <p>Creative Technologist & Digital Artist</p>
+                    <p>Transforming Ideas into Digital Realities</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/918250791848" target="_blank" class="social-link">WhatsApp</a>
+                        <a href="mailto:pratham9563@gmail.com" class="social-link">Email</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Services</h4>
+                        <a href="#services">UI/UX Design</a>
+                        <a href="#services">3D Design & Animation</a>
+                        <a href="#services">Web Development</a>
+                        <a href="#services">AI Creative Solutions</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Company</h4>
+                        <a href="#about">About</a>
+                        <a href="#portfolio">Portfolio</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#testimonials">Testimonials</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Contact</h4>
+                        <a href="#contact">Get Quote</a>
+                        <a href="https://wa.me/918250791848" target="_blank">WhatsApp</a>
+                        <a href="mailto:pratham9563@gmail.com">Email</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-achievements">
+                    <span>🏆 50+ Projects</span>
+                    <span>⭐ 25+ Happy Clients</span>
+                    <span>🚀 3+ Years Experience</span>
+                    <span>⚡ 48hr Response Time</span>
+                </div>
+                <p>&copy; 2025 Pratham Kapoor Chouhan. All rights reserved. Let's create something amazing together!</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
